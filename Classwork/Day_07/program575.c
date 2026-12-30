@@ -1,0 +1,48 @@
+//Stack
+#include<stdio.h>
+#include<stdlib.h>
+
+struct node
+{
+    int data;
+    struct node *next;
+};
+
+void push(struct node **first ,int iNo)   // InsertFirst
+{
+
+}
+
+int POP(struct node **first)    // DeleteFirst
+{
+    return 0;
+}
+
+void Display(struct node *first)
+{
+
+}
+
+int count(struct node *first)
+{
+    return 0;
+}
+
+int main()
+{
+    struct node *head;
+    int iRet = 0;
+    
+    push(&head,11);
+    push(&head,21);
+    push(&head,51);
+    push(&head,101);
+
+    iRet = POP(&head);
+    printf("poped element is : %d\n",iRet);
+
+    iRet = POP(&head);
+    printf("poped element is : %d\n",iRet);
+
+    return EXIT_SUCCESS;
+}
